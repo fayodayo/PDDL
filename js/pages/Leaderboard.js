@@ -57,18 +57,18 @@ export default {
                         'pearl': (score.rank >= 3) && (score.rank <= 9) , 
                         'diamond': (score.rank >= 10) && (score.rank <= 29) , 
                         'ruby': (score.rank >= 30) && (score.rank <= 66) , 
-                        'emerald': (score.rank >= 67) && (score.rank <= 108) , 
-                        'jade': (score.rank >= 109) && (score.rank <= 135) , 
-                        'osmium': (score.rank >= 136) && (score.rank <= 170) ,
-                        'sapphire': (score.rank >= 171) && (score.rank <= 189) , 
-                        'titanium': (score.rank >= 190) && (score.rank <= 214) ,
-                        'platinum': (score.rank >= 215) && (score.rank <= 238) , 
-                        'amber': (score.rank >= 239) && (score.rank <= 276) , 
-                        'gold': (score.rank >= 277) && (score.rank <= 313) , 
-                        'silver': (score.rank >= 314) && (score.rank <= 344) , 
-                        'bronze': (score.rank >= 345) && (score.rank <= 378) , 
-                        'copper': (score.rank >= 379) && (score.rank <= 403) , 
-                        'beginner': (score.rank >= 404)}"  target="_blank" :href="score.link">{{ score.level }}</a>
+                        'emerald': (score.rank >= 67) && (score.rank <= 109) , 
+                        'jade': (score.rank >= 110) && (score.rank <= 136) , 
+                        'osmium': (score.rank >= 137) && (score.rank <= 171) ,
+                        'sapphire': (score.rank >= 172) && (score.rank <= 190) , 
+                        'titanium': (score.rank >= 191) && (score.rank <= 217) ,
+                        'platinum': (score.rank >= 218) && (score.rank <= 241) , 
+                        'amber': (score.rank >= 242) && (score.rank <= 279) , 
+                        'gold': (score.rank >= 280) && (score.rank <= 316) , 
+                        'silver': (score.rank >= 317) && (score.rank <= 347) , 
+                        'bronze': (score.rank >= 348) && (score.rank <= 381) , 
+                        'copper': (score.rank >= 382) && (score.rank <= 406) , 
+                        'beginner': (score.rank >= 407)}"  target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
@@ -87,18 +87,18 @@ export default {
                         'pearl': (score.rank >= 3) && (score.rank <= 9) , 
                         'diamond': (score.rank >= 10) && (score.rank <= 29) , 
                         'ruby': (score.rank >= 30) && (score.rank <= 66) , 
-                        'emerald': (score.rank >= 67) && (score.rank <= 108) , 
-                        'jade': (score.rank >= 109) && (score.rank <= 135) , 
-                        'osmium': (score.rank >= 136) && (score.rank <= 170) ,
-                        'sapphire': (score.rank >= 171) && (score.rank <= 189) , 
-                        'titanium': (score.rank >= 190) && (score.rank <= 214) ,
-                        'platinum': (score.rank >= 215) && (score.rank <= 238) , 
-                        'amber': (score.rank >= 239) && (score.rank <= 276) , 
-                        'gold': (score.rank >= 277) && (score.rank <= 313) , 
-                        'silver': (score.rank >= 314) && (score.rank <= 344) , 
-                        'bronze': (score.rank >= 345) && (score.rank <= 378) , 
-                        'copper': (score.rank >= 379) && (score.rank <= 403) , 
-                        'beginner': (score.rank >= 404)}"  target="_blank" :href="score.link">{{ score.level }}</a>
+                        'emerald': (score.rank >= 67) && (score.rank <= 109) , 
+                        'jade': (score.rank >= 110) && (score.rank <= 136) , 
+                        'osmium': (score.rank >= 137) && (score.rank <= 171) ,
+                        'sapphire': (score.rank >= 172) && (score.rank <= 190) , 
+                        'titanium': (score.rank >= 191) && (score.rank <= 217) ,
+                        'platinum': (score.rank >= 218) && (score.rank <= 241) , 
+                        'amber': (score.rank >= 242) && (score.rank <= 279) , 
+                        'gold': (score.rank >= 280) && (score.rank <= 316) , 
+                        'silver': (score.rank >= 317) && (score.rank <= 347) , 
+                        'bronze': (score.rank >= 348) && (score.rank <= 381) , 
+                        'copper': (score.rank >= 382) && (score.rank <= 406) , 
+                        'beginner': (score.rank >= 407)}"  target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
@@ -117,18 +117,18 @@ export default {
                         'pearl': (score.rank >= 3) && (score.rank <= 9) , 
                         'diamond': (score.rank >= 10) && (score.rank <= 29) , 
                         'ruby': (score.rank >= 30) && (score.rank <= 66) , 
-                        'emerald': (score.rank >= 67) && (score.rank <= 108) , 
-                        'jade': (score.rank >= 109) && (score.rank <= 135) , 
-                        'osmium': (score.rank >= 136) && (score.rank <= 170) ,
-                        'sapphire': (score.rank >= 171) && (score.rank <= 189) , 
-                        'titanium': (score.rank >= 190) && (score.rank <= 214) ,
-                        'platinum': (score.rank >= 215) && (score.rank <= 238) , 
-                        'amber': (score.rank >= 239) && (score.rank <= 276) , 
-                        'gold': (score.rank >= 277) && (score.rank <= 313) , 
-                        'silver': (score.rank >= 314) && (score.rank <= 344) , 
-                        'bronze': (score.rank >= 345) && (score.rank <= 378) , 
-                        'copper': (score.rank >= 379) && (score.rank <= 403) , 
-                        'beginner': (score.rank >= 404)}" target="_blank" :href="score.link">{{ score.percent }}% {{ score.level }}</a>
+                        'emerald': (score.rank >= 67) && (score.rank <= 109) , 
+                        'jade': (score.rank >= 110) && (score.rank <= 136) , 
+                        'osmium': (score.rank >= 137) && (score.rank <= 171) ,
+                        'sapphire': (score.rank >= 172) && (score.rank <= 190) , 
+                        'titanium': (score.rank >= 191) && (score.rank <= 217) ,
+                        'platinum': (score.rank >= 218) && (score.rank <= 241) , 
+                        'amber': (score.rank >= 242) && (score.rank <= 279) , 
+                        'gold': (score.rank >= 280) && (score.rank <= 316) , 
+                        'silver': (score.rank >= 317) && (score.rank <= 347) , 
+                        'bronze': (score.rank >= 348) && (score.rank <= 381) , 
+                        'copper': (score.rank >= 382) && (score.rank <= 406) , 
+                        'beginner': (score.rank >= 407)}" target="_blank" :href="score.link">{{ score.percent }}% {{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
