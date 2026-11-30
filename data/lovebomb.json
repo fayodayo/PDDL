@@ -23,7 +23,7 @@
             "link": "https://www.youtube.com/watch?v=pVEGrDa5Y3s",
             "percent": 100
         },
-                                                                                                              {
+                                                        {
             "user": "Aery",
             "link": "https://youtu.be/BhXY6CwQTD0",
             "percent": 100
@@ -36,6 +36,7 @@
             {
             "user": "[MEOW] Sibster",
             "link": "https://youtu.be/V3bWoqsHqEk",
-            "percent": 98                            {
+            "percent": 98 
+            }
     ]
 }
