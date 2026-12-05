@@ -8,5 +8,10 @@
     "percentToQualify": "66",
     "password": "Amber",
     "records": [
+                                                {
+            "user": "Ben wave",
+            "link": "https://youtu.be/oT_vkAIU4WE?si=UAked93wibMyyidE",
+            "percent": 100
+        }
     ]
 }
