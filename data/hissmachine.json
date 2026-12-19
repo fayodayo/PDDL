@@ -3,11 +3,16 @@
     "name": "Hiss Machine",
     "author": "Cerulean_v3",
     "creators": [],
-    "verifier": "[MEOW] Kittyen",
-    "verification": "https://www.youtube.com/watch?v=xB3TwVDuOS0",
+    "verifier": "[NYA] ryanbro_hi",
+    "verification": "https://youtu.be/mBAf5pOo2dg",
     "percentToQualify": "66",
-    "password": "Emerald",
+    "password": "Osmium",
     "records": [
+                                                 {
+            "user": "[MEOW] Kittyen",
+            "link": "https://www.youtube.com/watch?v=xB3TwVDuOS0",
+            "percent": 100
+        },
                                          {
             "user": "[NYA] ScarlettParacosm",
             "link": "https://youtu.be/looyZkKeeIs?si=sxHQ1OlSi5ijha1s",
