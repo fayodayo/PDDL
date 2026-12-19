@@ -32,19 +32,19 @@ export default {
                         'amethyst': i <= 2 , 
                         'pearl': (i >= 2) && (i <= 8) , 
                         'diamond': (i >= 9) && (i <= 28) , 
-                        'ruby': (i >= 29) && (i <= 67) , 
-                        'emerald': (i >= 68) && (i <= 110) , 
-                        'jade': (i >= 111) && (i <= 137) , 
-                        'osmium': (i >= 138) && (i <= 173) ,
-                        'sapphire': (i >= 174) && (i <= 192) , 
-                        'titanium': (i >= 193) && (i <= 219) ,
-                        'platinum': (i >= 220) && (i <= 243) , 
-                        'amber': (i >= 244) && (i <= 281) , 
-                        'gold': (i >= 282) && (i <= 318) , 
-                        'silver': (i >= 319) && (i <= 349) ,  
-                        'bronze': (i >= 350) && (i <= 383) , 
-                        'copper': (i >= 384) && (i <= 408) , 
-                        'beginner': (i >= 409)}">
+                        'ruby': (i >= 29) && (i <= 68) , 
+                        'emerald': (i >= 69) && (i <= 111) , 
+                        'jade': (i >= 112) && (i <= 138) , 
+                        'osmium': (i >= 139) && (i <= 174) ,
+                        'sapphire': (i >= 175) && (i <= 193) , 
+                        'titanium': (i >= 194) && (i <= 220) ,
+                        'platinum': (i >= 221) && (i <= 244) , 
+                        'amber': (i >= 245) && (i <= 282) , 
+                        'gold': (i >= 283) && (i <= 319) , 
+                        'silver': (i >= 320) && (i <= 350) ,  
+                        'bronze': (i >= 351) && (i <= 384) , 
+                        'copper': (i >= 385) && (i <= 409) , 
+                        'beginner': (i >= 410)}">
                             <button @click="selected = i">
                                 <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
                             </button>
