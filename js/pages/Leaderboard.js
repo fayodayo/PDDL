@@ -65,10 +65,10 @@ export default {
                         'platinum': (score.rank >= 222) && (score.rank <= 245) , 
                         'amber': (score.rank >= 246) && (score.rank <= 283) , 
                         'gold': (score.rank >= 284) && (score.rank <= 320) , 
-                        'silver': (score.rank >= 321) && (score.rank <= 351) , 
-                        'bronze': (score.rank >= 352) && (score.rank <= 385) , 
-                        'copper': (score.rank >= 386) && (score.rank <= 410) , 
-                        'beginner': (score.rank >= 411)}"  target="_blank" :href="score.link">{{ score.level }}</a>
+                        'silver': (score.rank >= 321) && (score.rank <= 350) , 
+                        'bronze': (score.rank >= 351) && (score.rank <= 384) , 
+                        'copper': (score.rank >= 385) && (score.rank <= 409) , 
+                        'beginner': (score.rank >= 410)}"  target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
@@ -95,10 +95,10 @@ export default {
                         'platinum': (score.rank >= 222) && (score.rank <= 245) , 
                         'amber': (score.rank >= 246) && (score.rank <= 283) , 
                         'gold': (score.rank >= 284) && (score.rank <= 320) , 
-                        'silver': (score.rank >= 321) && (score.rank <= 351) , 
-                        'bronze': (score.rank >= 352) && (score.rank <= 385) , 
-                        'copper': (score.rank >= 386) && (score.rank <= 410) , 
-                        'beginner': (score.rank >= 411)}"  target="_blank" :href="score.link">{{ score.level }}</a>
+                        'silver': (score.rank >= 321) && (score.rank <= 350) , 
+                        'bronze': (score.rank >= 351) && (score.rank <= 384) , 
+                        'copper': (score.rank >= 385) && (score.rank <= 409) , 
+                        'beginner': (score.rank >= 410)}"  target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
@@ -125,10 +125,10 @@ export default {
                         'platinum': (score.rank >= 222) && (score.rank <= 245) , 
                         'amber': (score.rank >= 246) && (score.rank <= 283) , 
                         'gold': (score.rank >= 284) && (score.rank <= 320) , 
-                        'silver': (score.rank >= 321) && (score.rank <= 351) , 
-                        'bronze': (score.rank >= 352) && (score.rank <= 385) , 
-                        'copper': (score.rank >= 386) && (score.rank <= 410) , 
-                        'beginner': (score.rank >= 411)}" target="_blank" :href="score.link">{{ score.percent }}% {{ score.level }}</a>
+                        'silver': (score.rank >= 321) && (score.rank <= 350) , 
+                        'bronze': (score.rank >= 351) && (score.rank <= 384) , 
+                        'copper': (score.rank >= 385) && (score.rank <= 409) , 
+                        'beginner': (score.rank >= 410)}" target="_blank" :href="score.link">{{ score.percent }}% {{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
