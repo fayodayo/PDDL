@@ -38,13 +38,13 @@ export default {
                         'osmium': (i >= 140) && (i <= 174) ,
                         'sapphire': (i >= 175) && (i <= 193) , 
                         'titanium': (i >= 194) && (i <= 220) ,
-                        'platinum': (i >= 221) && (i <= 244) , 
-                        'amber': (i >= 245) && (i <= 282) , 
-                        'gold': (i >= 283) && (i <= 319) , 
-                        'silver': (i >= 320) && (i <= 349) ,  
-                        'bronze': (i >= 350) && (i <= 383) , 
-                        'copper': (i >= 384) && (i <= 408) , 
-                        'beginner': (i >= 409)}">
+                        'platinum': (i >= 221) && (i <= 245) , 
+                        'amber': (i >= 246) && (i <= 284) , 
+                        'gold': (i >= 285) && (i <= 321) , 
+                        'silver': (i >= 322) && (i <= 351) ,  
+                        'bronze': (i >= 352) && (i <= 385) , 
+                        'copper': (i >= 386) && (i <= 410) , 
+                        'beginner': (i >= 411)}">
                             <button @click="selected = i">
                                 <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
                             </button>
