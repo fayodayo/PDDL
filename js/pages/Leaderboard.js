@@ -62,13 +62,13 @@ export default {
                         'osmium': (score.rank >= 141) && (score.rank <= 175) ,
                         'sapphire': (score.rank >= 176) && (score.rank <= 194) , 
                         'titanium': (score.rank >= 195) && (score.rank <= 221) ,
-                        'platinum': (score.rank >= 222) && (score.rank <= 245) , 
-                        'amber': (score.rank >= 246) && (score.rank <= 283) , 
-                        'gold': (score.rank >= 284) && (score.rank <= 320) , 
-                        'silver': (score.rank >= 321) && (score.rank <= 350) , 
-                        'bronze': (score.rank >= 351) && (score.rank <= 384) , 
-                        'copper': (score.rank >= 385) && (score.rank <= 409) , 
-                        'beginner': (score.rank >= 410)}"  target="_blank" :href="score.link">{{ score.level }}</a>
+                        'platinum': (score.rank >= 222) && (score.rank <= 246) , 
+                        'amber': (score.rank >= 247) && (score.rank <= 285) , 
+                        'gold': (score.rank >= 286) && (score.rank <= 322) , 
+                        'silver': (score.rank >= 323) && (score.rank <= 352) , 
+                        'bronze': (score.rank >= 353) && (score.rank <= 386) , 
+                        'copper': (score.rank >= 387) && (score.rank <= 411) , 
+                        'beginner': (score.rank >= 412)}"  target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
