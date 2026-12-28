@@ -67,8 +67,8 @@ export default {
                         'gold': (score.rank >= 285) && (score.rank <= 321) , 
                         'silver': (score.rank >= 322) && (score.rank <= 351) , 
                         'bronze': (score.rank >= 352) && (score.rank <= 385) , 
-                        'copper': (score.rank >= 386) && (score.rank <= 410) , 
-                        'beginner': (score.rank >= 411)}"  target="_blank" :href="score.link">{{ score.level }}</a>
+                        'copper': (score.rank >= 386) && (score.rank <= 411) , 
+                        'beginner': (score.rank >= 412)}"  target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
@@ -97,8 +97,8 @@ export default {
                         'gold': (score.rank >= 285) && (score.rank <= 321) , 
                         'silver': (score.rank >= 322) && (score.rank <= 351) , 
                         'bronze': (score.rank >= 352) && (score.rank <= 385) , 
-                        'copper': (score.rank >= 386) && (score.rank <= 410) , 
-                        'beginner': (score.rank >= 411)}"  target="_blank" :href="score.link">{{ score.level }}</a>
+                        'copper': (score.rank >= 386) && (score.rank <= 411) , 
+                        'beginner': (score.rank >= 412)}"  target="_blank" :href="score.link">{{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
@@ -127,8 +127,8 @@ export default {
                         'gold': (score.rank >= 285) && (score.rank <= 321) , 
                         'silver': (score.rank >= 322) && (score.rank <= 351) , 
                         'bronze': (score.rank >= 352) && (score.rank <= 385) , 
-                        'copper': (score.rank >= 386) && (score.rank <= 410) , 
-                        'beginner': (score.rank >= 411)}" target="_blank" :href="score.link">{{ score.percent }}% {{ score.level }}</a>
+                        'copper': (score.rank >= 386) && (score.rank <= 411) , 
+                        'beginner': (score.rank >= 412)}" target="_blank" :href="score.link">{{ score.percent }}% {{ score.level }}</a>
                                 </td>
                                 <td class="score">
                                     <p>+{{ localize(score.score) }}</p>
