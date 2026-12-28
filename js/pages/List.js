@@ -43,8 +43,8 @@ export default {
                         'gold': (i >= 284) && (i <= 320) , 
                         'silver': (i >= 321) && (i <= 350) ,  
                         'bronze': (i >= 351) && (i <= 384) , 
-                        'copper': (i >= 385) && (i <= 409) , 
-                        'beginner': (i >= 410)}">
+                        'copper': (i >= 385) && (i <= 410) , 
+                        'beginner': (i >= 411)}">
                             <button @click="selected = i">
                                 <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
                             </button>
